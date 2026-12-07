@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "GST Fraud Detection & Economic Anomaly Prediction",
-  description: "AI-powered GST Tax Evasion Detection and Economic Anomaly Prediction System using Machine Learning",
+  title: "2024 GST Tax Evasion Detection & Economic Anomaly Prediction System",
+  description: "GST Tax Evasion Detection and Economic Anomaly Prediction System using Machine Learning",
   keywords: ["GST", "Fraud Detection", "Tax Evasion", "Machine Learning", "Anomaly Detection", "SHAP"],
   authors: [{ name: "GST Analytics Team" }],
   icons: {

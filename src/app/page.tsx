@@ -333,7 +333,7 @@ export default function GSTDashboard() {
         <div className="text-center">
           <Loader2 className="h-12 w-12 animate-spin text-emerald-600 mx-auto mb-4" />
           <h2 className="text-xl font-semibold text-gray-700">
-            Initializing GST Fraud Detection System
+            Initializing 2024 GST Tax Evasion Detection System
           </h2>
           <p className="text-gray-500 mt-2">
             Loading ML models and computing analytics...
@@ -375,10 +375,10 @@ export default function GSTDashboard() {
               </div>
               <div>
                 <h1 className="text-lg font-bold text-gray-900">
-                  GST Fraud Detection
+                  2024 GST Tax Evasion Detection
                 </h1>
                 <p className="text-xs text-gray-500">
-                  Tax Evasion & Economic Anomaly Prediction
+                  Economic Anomaly Prediction System
                 </p>
               </div>
             </div>
@@ -480,8 +480,7 @@ export default function GSTDashboard() {
         <div className="max-w-[1600px] mx-auto px-4 sm:px-6 py-4">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-2 text-sm text-gray-500">
             <p>
-              © 2024 GST Tax Evasion Detection & Economic Anomaly Prediction
-              System
+              © 2024 GST Tax Evasion Detection & Economic Anomaly Prediction System
             </p>
             <p>
               Powered by ML • XGBoost • LightGBM • SHAP • FastAPI • Next.js

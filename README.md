@@ -1,6 +1,6 @@
-# 🚨 GST Fraud Detection using Machine Learning
+# 2024 GST Tax Evasion Detection & Economic Anomaly Prediction System
 
-> An AI-powered GST Fraud Detection Dashboard that leverages Machine Learning to identify suspicious GST transactions, assess taxpayer risk, visualize fraud trends, and assist authorities in preventing tax evasion.
+> An AI-powered dashboard that uses machine learning to identify suspicious GST transactions, assess taxpayer risk, visualize fraud trends, and assist authorities in preventing tax evasion.
 
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![Next.js](https://img.shields.io/badge/Next.js-16-black)
